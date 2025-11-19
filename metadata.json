@@ -1,0 +1,7 @@
+{
+  "name": "NeuralFit: Virtual Wardrobe AI",
+  "description": "Analyze your photo, generate a digital mannequin, and try on any outfit using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
